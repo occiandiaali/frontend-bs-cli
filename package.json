@@ -1,0 +1,35 @@
+{
+  "name": "frontend-bootstrap-cli",
+  "version": "1.0.0",
+  "description": "Bootstrap whatever frontend app sharply",
+  "main": "index.js",
+  "bin": {
+    "frontend-bootstrap": "./cli.js"
+  },
+  "scripts": {
+    "start": "node ./cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "frontend",
+    "setup",
+    "bootstrap",
+    "react",
+    "vue",
+    "angular",
+    "svelte",
+    "framework",
+    "library",
+    "next",
+    "nuxt",
+    "solid"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "inquirer": "^9.3.8"
+  }
+}
